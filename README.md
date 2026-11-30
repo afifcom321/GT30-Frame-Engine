@@ -1,6 +1,6 @@
 <div align="center">
 
-# GT30 Frame Engine..
+# GT30 Frame Engine
 
 **Technical audit and research roadmap for frame interpolation / frame generation on the Infinix GT 30 Pro**
 
